@@ -1,0 +1,1 @@
+The articles are categorized as Easy and Difficult 
