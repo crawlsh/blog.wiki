@@ -1,0 +1,1 @@
+Please leave us a message before you use our articles for any purpose
